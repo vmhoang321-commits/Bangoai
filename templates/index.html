@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tri Ân Bà Ngoại – Ngày 20/11</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom right, #fff0f6, #fef8ff);
+      color: #3d246c;
+      text-align: center;
+      padding: 40px 20px;
+      overflow-x: hidden;
+    }
+
+    .card {
+      position: relative;
+      background: #fff;
+      border-radius: 18px;
+      max-width: 720px;
+      margin: 60px auto;
+      padding: 50px 25px;
+      box-shadow: 0 8px 25px rgba(142, 68, 173, 0.15);
+      border: 2px solid #e1caff;
+      z-index: 2;
+    }
+
+    h1 {
+      color: #7b2cbf;
+      font-size: 2.6em;
+      margin-bottom: 10px;
+      text-shadow: 0 1px 4px rgba(123,44,191,0.2);
+    }
+
+    h2 {
+      color: #5e548e;
+      margin-top: 0;
+      font-weight: 500;
+      font-size: 1.3em;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.7;
+      margin: 20px auto;
+      max-width: 600px;
+    }
+
+    .signature {
+      margin-top: 35px;
+      font-style: italic;
+      color: #5e548e;
+    }
+
+    .heart {
+      color: #e6399b;
+      font-size: 42px;
+      margin-top: 25px;
+      animation: pulse 1.3s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.2); opacity: 0.85; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    /* 🌸 Cánh hoa rơi */
+    .petal {
+      position: fixed;
+      top: -10vh;
+      color: #d4a5ff;
+      font-size: 22px;
+      opacity: 0.85;
+      animation: fall linear infinite;
+      z-index: 1;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(-10vh) rotate(0deg); opacity: 0.9; }
+      100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+    }
+
+    /* Ảnh bà ngoại */
+    .grandma-img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #e1caff;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🌸 Cánh hoa rơi -->
+  <script>
+    const petalCount = 20;
+    for (let i = 0; i < petalCount; i++) {
+      const petal = document.createElement('div');
+      petal.classList.add('petal');
+      petal.innerHTML = '💜';
+      petal.style.left = Math.random() * 100 + 'vw';
+      petal.style.animationDuration = (6 + Math.random() * 5) + 's';
+      petal.style.fontSize = (18 + Math.random() * 10) + 'px';
+      petal.style.animationDelay = (Math.random() * 5) + 's';
+      document.body.appendChild(petal);
+    }
+  </script>
+
+  <div class="card">
+    <!-- 👇 Thay link ảnh thật của Bà ngoại -->
+    <img src="{{ url_for('static', filename='Balan.jpg') }}" alt="Bà Ngoại" class="grandma-img">
+
+    <h1>Tri Ân bà ngoại: Hà Thị Xuân Lan</h1>
+    <h2>Nhân Ngày Nhà Giáo Việt Nam 20/11</h2>
+
+    <p>
+      Bà kính yêu,<br>
+      Nhân ngày 20/11, con xin gửi đến Bà lời tri ân sâu sắc nhất.  
+      Cảm ơn Bà đã dạy dỗ, dìu dắt và truyền cảm hứng cho con bằng tấm lòng yêu nghề và trái tim ấm áp.  
+      Những bài học và kỷ niệm bên Bà sẽ luôn là hành trang quý giá trong cuộc đời con.
+    </p>
+
+    <p>
+      Chúc Bà luôn mạnh khỏe, hạnh phúc, và mãi giữ nụ cười rạng rỡ.  
+      Con yêu Bà rất nhiều và sẽ mãi trân trọng mọi khoảnh khắc bên Bà.
+    </p>
+
+    <div class="heart">💖</div>
+
+    <div class="signature">
+      — Cháu của bà: <strong>Vi Minh Hoàng</strong> —
+    </div>
+  </div>
+</body>
+</html>
